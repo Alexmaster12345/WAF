@@ -1,0 +1,4 @@
+web-ui/venv/
+__pycache__/
+*.pyc
+.env
